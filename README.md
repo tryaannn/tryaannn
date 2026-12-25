@@ -1,93 +1,40 @@
-<div align="center">
-  <img height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnF3MWpkYnh5dXBkYmtoN290Mnd0YWhmNTJmdnB3cGl3YmF1ZThvMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iIqmM5tTjmpOB9mpbn/giphy.gif"  />
-</div>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Try Apriyana Nugraha, Full Stack Developer. Websites and web apps, from interface to database. Indonesia.">
+  </picture>
+</p>
 
-###
+I'm a full stack developer from Indonesia and a student at Siliwangi University. I build websites and web apps for businesses and organizations, covering everything from the interface to the database and server behind it.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=tryaannn.tryaannn&"  />
-</div>
+Currently accepting freelance projects.
 
-###
+**[Portfolio](https://www.try-portfolio.my.id)** · **[Email](mailto:tryapriyana@gmail.com)** · [Sribu](https://www.sribu.com/id/users/tryaannn/jasa-pembuatan-website-custom-modern-profesional-c0980251-f44f-40bd-af8a-439973be2a86) · [Instagram](https://instagram.com/tryaannn_) · [Facebook](https://www.facebook.com/profile.php?id=100009203661358)
 
-<div align="center">
-  <a href="https://www.facebook.com/profile.php?id=100009203661358" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a>
-  <a href="https://instagram.com/tryaannn_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="tryapriyana@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
+## Selected work
 
-###
+| Project | What it does |
+| :-- | :-- |
+| **[Pandawa&nbsp;POS](https://pandawa-pos.my.id)** | Multi-tenant point of sale with inventory, shift reconciliation, purchasing, and sales reports<br><sub>Next.js, TypeScript, Prisma, PostgreSQL</sub> |
+| **[Try&nbsp;Invoice](https://try-invoice.my.id)** | Bilingual invoicing with PDF export, public links, and receivables tracking<br><sub>React, Bun, Elysia, Prisma, PostgreSQL</sub> |
+| **[BoothLoop](https://boothloop.my.id)** | Self-service photobooth and 360° videobooth with QRIS payment and instant printing<br><sub>React, Express, Supabase</sub> |
+| **[Giziin](https://giziin.web.id)** | Nutrition information tool for nutritionists<br><sub>Next.js, Drizzle, PostgreSQL</sub> |
+| **[Try&nbsp;Games](https://trygames.my.id)** | Realtime party games on a big screen, with phones as controllers for up to 8 players<br><sub>Preact, Node.js, WebSocket</sub> |
 
-<h1 align="center">Hey there 👋</h1>
+Source code for these projects is private. Each link opens the live site.
 
-###
+## Open source
 
-<h3 align="left">😁  About Me</h3>
+- **[earth-rotation](https://github.com/tryaannn/earth-rotation)**: interactive 3D Earth in raw WebGL and GLSL, with no framework. [Live demo](https://earth-3d-rotation.vercel.app)
+- **[hybrid-matrix-multiplication](https://github.com/tryaannn/hybrid-matrix-multiplication)**: parallel matrix multiplication with MPI and OpenMP (Numba) on a multi-node Docker cluster. [Live demo](https://hybrid-matrix-multiplication.vercel.app)
+- **[klasifikasi-jenis-sampah](https://github.com/tryaannn/klasifikasi-jenis-sampah)**: household waste image classification with CNNs in PyTorch. In progress.
 
-###
+## Tech stack
 
-<p align="left">I'm Tryan from Indonesia<br><br>🧑🏻‍🎓 I’m a student at Siliwangi University<br>🔎 I’m currently exploring JavaScript and its ecosystem, ex React, Next</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/appwrite/appwrite-original.svg" height="40" alt="appwrite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="40" alt="threejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-</div>
-
-###
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | TypeScript, JavaScript, Python, PHP |
+| **Frontend** | React, Next.js, Vite, Tailwind CSS |
+| **Backend** | Node.js, Bun, Express, NestJS, Elysia, Laravel |
+| **Data** | PostgreSQL, MySQL, Prisma, Drizzle, Supabase |
+| **Mobile and tools** | React Native, PWA, Docker, Git |

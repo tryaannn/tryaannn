@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Try Apriyana Nugraha, Full Stack Developer</title>
+  <desc id="desc">Websites and web apps, from interface to database. Based in Indonesia.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="126" font-size="64" font-weight="700" letter-spacing="-2" fill="#0a0a0a">Try Apriyana Nugraha</text>
+    <text x="66" y="178" font-size="30" font-weight="500" fill="#0a0a0a">Full Stack Developer</text>
+    <text x="66" y="224" font-size="24" fill="#6b7280">Websites and web apps, from interface to database. Indonesia.</text>
+  </g>
+  <!-- Three layers of the stack: database, server, interface -->
+  <g stroke="#0a0a0a" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M1000 146 1112 202 1000 258 888 202Z" fill="#ffffff" stroke-opacity="0.3"/>
+    <path d="M1000 94 1112 150 1000 206 888 150Z" fill="#ffffff" stroke-opacity="0.6"/>
+    <path d="M1000 42 1112 98 1000 154 888 98Z" fill="#0a0a0a"/>
+  </g>
+</svg>
